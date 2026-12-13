@@ -1,2 +1,6 @@
 # local editor and preview settings, not part of the site
 .claude/
+
+# APK signing key: kept in repository secrets, never committed
+*.keystore
+*.jks

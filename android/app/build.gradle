@@ -6,15 +6,17 @@ android {
         applicationId 'com.bothaina.roze'
         minSdk 21
         targetSdk 34
-        versionCode 1
-        versionName '1.0'
+        versionCode 2
+        versionName '2.0'
     }
     signingConfigs {
         release {
+            // The signing key is not kept in this public repository: the build workflow
+            // writes it from the repository secrets ROZE_KEYSTORE_B64 and ROZE_KS_PASS.
             storeFile file('roze.keystore')
-            storePassword 'A6SB45X0dKcJT9frFPmG7fW6'
+            storePassword System.getenv('ROZE_KS_PASS') ?: ''
             keyAlias 'roze'
-            keyPassword 'A6SB45X0dKcJT9frFPmG7fW6'
+            keyPassword System.getenv('ROZE_KS_PASS') ?: ''
         }
     }
     buildTypes {

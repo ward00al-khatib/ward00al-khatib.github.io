@@ -1,7 +1,7 @@
 {
-  "name": "Bothaina_Roze — نسخ الكتيب المرخّصة",
+  "name": "مساعد أ. بثينة",
   "short_name": "Bothaina_Roze",
-  "description": "إنشاء نسخ مرخّصة من كتيب دورة الوعي بالمشاعر باسم كل زبون.",
+  "description": "نسخ الأدلة المرخّصة، وسجل المتدربين وجلسات الدعم، ومتابعة الورشة.",
   "lang": "ar",
   "dir": "rtl",
   "id": "/booklet/",
@@ -10,7 +10,7 @@
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#FFFFFF",
-  "theme_color": "#1F8890",
+  "theme_color": "#1F6F78",
   "icons": [
     {"src": "assets/pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
     {"src": "assets/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
