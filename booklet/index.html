@@ -124,7 +124,7 @@ const phoneKey=s=>{const d=normPhone(s).replace(/\D/g,'');return d.slice(-9)};
 const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const fmtDate=d=>{try{return d?new Date(d).toLocaleDateString('ar-SY',{year:'numeric',month:'short',day:'numeric'}):''}catch(e){return ''}};
 const initials=n=>clean(n).split(' ').slice(0,2).map(w=>w[0]||'').join(' ');
-const VERSION='2.0';
+const VERSION='2.1';
 
 /* ================= config ================= */
 const AXES=['الحب الصحي للذات','الهدوء والامتنان','النوايا والقناعات','القيم'];
@@ -311,7 +311,7 @@ function msgJh(name,code,g){
   AXES.forEach((a,i)=>L.push('المحور '+ORDW[i]+'، '+a+': '+VIDS[i]));
   L.push('(تجد'+v('ين','')+' الروابط أيضًا في الدليل، في بداية كل محور.)','');
   L.push('٤. جلستا دعم: '+v('لكِ','لك')+' خلال الدورة جلستا دعم مع أ. بثينة، '+v('تطلبينهما','تطلبهما')+' عند الحاجة بالتواصل على الأرقام الموجودة في صفحة 9 من الدليل.','');
-  L.push('٥. في نهاية الدورة: '+v('عودي','عُد')+' إلى إفاداتك الخمس في صفحة 54، '+v('وانظري','وانظر')+' ماذا تحقق منها.');
+  L.push('٥. في نهاية الدورة: '+v('عودي','عُد')+' إلى إفاداتك الخمس في صفحة 56، '+v('وانظري','وانظر')+' ماذا تحقق منها.');
   if(tg) L.push('','قناة الدورة على تيليغرام:',tg);
   L.push('','هذه النسخة مرخّصة باسمك (رمزها '+code+') للاستخدام الشخصي فقط، فنرجو عدم مشاركتها أو نشرها.','');
   if(contact) L.push('للتواصل مع أ. بثينة صلاح شقير:',contact,'');

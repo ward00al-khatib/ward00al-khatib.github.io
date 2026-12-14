@@ -1,6 +1,6 @@
 // Offline cache for the app. Bump VERSION when files change.
 // Course files (vault/) are not cached here: they are stored decrypted in IndexedDB once unlocked.
-const VERSION = 'roze-v6';
+const VERSION = 'roze-v7';
 const FILES = ['./', './index.html', './manifest.webmanifest',
   './assets/pdf-lib.min.js', './assets/logo.svg', './assets/pwa-192.png', './assets/pwa-512.png',
   './assets/IBMPlexSansArabic-Regular.ttf', './assets/IBMPlexSansArabic-Medium.ttf', './assets/IBMPlexSansArabic-SemiBold.ttf',

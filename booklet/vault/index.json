@@ -18,9 +18,9 @@
    "course": "jh",
    "title": "دليل المتدرّب — جودة حياة",
    "aud": "trainee",
-   "size": 2864483,
-   "sha": "7ef05b4eab2ed99d",
-   "ver": "7ef05b4e"
+   "size": 2892162,
+   "sha": "e24aedaa62d6edbb",
+   "ver": "e24aedaa"
   },
   {
    "id": "jh_ws",
@@ -72,13 +72,13 @@
    "course": "jh",
    "title": "أسئلة جلسة الدعم — المحور الرابع",
    "aud": "trainer",
-   "size": 257881,
-   "sha": "1f8d81fe17232177",
-   "ver": "1f8d81fe"
+   "size": 257874,
+   "sha": "408359828c2ee98f",
+   "ver": "40835982"
   }
  ],
  "check": {
-  "iv": "21afdb024c3cf12b880b1a3a",
-  "ct": "220834110b72bc9aec8c59ba2b1c26fc4ef28180705e71cd4646de14cc"
+  "iv": "d6db4cf8552fffec97e66b94",
+  "ct": "1f9fbefc15aa892662437d2f69351995d5c1ad05ae3857131fe48f1513"
  }
 }
