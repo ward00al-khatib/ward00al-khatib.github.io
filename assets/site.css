@@ -405,7 +405,7 @@ html[data-lang="ar"] footer .wrap{font-family:var(--f-body);font-size:13.5px}
 }
 @media print{
   :root{--paper:#fff;--sheet:#fff;--ink:#000;--ink-2:#333;--rule:#bbb;--signal:#000;--signal-ink:#000;--band-bg:#fff;--band-fg:#000;--band-muted:#333;--band-rule:#bbb}
-  .top,.cta,.stage,.bgword,.track,.bot,.cp,#gallery,.filters,.c-actions,.wro-media,.hero::before,.studio{display:none !important}
+  .top,.cta,.stage,.bgword,.track,.bot,.cp,#gallery,.filters,.c-actions,.wro-media,.hero::before,.studio,.vid{display:none !important}
   section{padding-block:18px}
   .hero-grid,.profile-grid,.wro,.contact,.proj{grid-template-columns:1fr}
   .track-wrap{padding-inline-start:0}
@@ -1082,3 +1082,34 @@ html[data-lang="ar"] .sw{padding-block:.3em;margin-block:-.3em}
   .label,.crumb,.eyebrow,.tags,.mcat,.tools,dt,th,figcaption,cite,footer .wrap > span{font-size:13px}
   dt span,th span,figcaption span,small + strong,small + strong span{font-size:13px}
 }
+
+/* ---------- design videos: loaded only when the visitor presses play ---------- */
+.vid{margin:28px 0 0;display:grid;gap:10px;min-width:0}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#0A0F1C;border:1px solid rgba(255,255,255,.08)}
+.vid video:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.vid figcaption{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink-2)}
+.vid .tag{font:500 11px/1.8 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);flex:none}
+html[data-lang="ar"] .vid .tag{font:600 12.5px/1.8 var(--f-body);letter-spacing:0}
+.vid + .specs{margin-top:32px}
+.vid + .build{margin-top:28px}
+.results.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#hexapod .sub-h{margin-top:clamp(44px,5vw,64px)}
+#hexapod .bullets,#website .bullets{margin-top:28px}
+.page-lead a{color:var(--signal-ink);text-decoration:none;border-bottom:1px solid currentColor}
+@media (max-width:620px){.results.three{grid-template-columns:1fr}}
+
+/* figures row in Arabic: keep the gap between a number and the divider on its right */
+html[dir="rtl"] .specs > div + div{padding-right:14px}
+@media (max-width:620px){html[dir="rtl"] .specs > div:nth-child(3){padding-right:0}}
+.linen + .pager{margin-top:clamp(40px,5vw,72px)}
+
+/* ---------- page not found ---------- */
+.lost{min-height:calc(100vh - 150px);min-height:calc(100svh - 150px);display:grid;align-items:center;padding-block:clamp(40px,7vw,88px)}
+.lost .wrap{display:grid;gap:22px;justify-items:start;width:100%}
+.lost-eyes{width:clamp(120px,17vw,190px);height:auto;overflow:visible}
+.lost-eyes .look{animation:lost-look 6s var(--ease) infinite}
+@keyframes lost-look{0%,18%{transform:translateX(0)}28%,48%{transform:translateX(-9px)}60%,82%{transform:translateX(9px)}94%,100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.lost-eyes .look{animation:none}}
+.lost-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:4px}
+.lost-links a{color:var(--signal-ink);text-decoration:none;font-weight:600;border-bottom:1px solid transparent}
+.lost-links a:hover{border-color:currentColor}

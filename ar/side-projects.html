@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>المشاريع الجانبية · ورد الخطيب</title>
-<meta name="description" content="برمجيات أبنيها إلى جانب عملي الهندسي، وأهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم.">
+<meta name="description" content="برمجيات وروبوتات أبنيها إلى جانب عملي الهندسي. أهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم، وأحدثها روبوت بست أرجل ما زال على الشاشة.">
 <meta property="og:title" content="المشاريع الجانبية · ورد الخطيب">
-<meta property="og:description" content="برمجيات أبنيها إلى جانب عملي الهندسي، وأهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم.">
-<meta property="og:image" content="https://ward00al-khatib.github.io/img/walle-front.jpg">
+<meta property="og:description" content="برمجيات وروبوتات أبنيها إلى جانب عملي الهندسي. أهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم، وأحدثها روبوت بست أرجل ما زال على الشاشة.">
+<meta property="og:image" content="https://ward00al-khatib.github.io/img/roze-composite.jpg">
 <meta property="og:url" content="https://ward00al-khatib.github.io/ar/side-projects.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SY">
@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" href="../img/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json" id="crumbs">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ورد الخطيب","item":"https://ward00al-khatib.github.io/ar/"},{"@type":"ListItem","position":2,"name":"المشاريع الجانبية","item":"https://ward00al-khatib.github.io/ar/side-projects.html"}]}</script>
 <script>
 /* language before the page paints. Each language has its own pages (English at the root, Arabic under /ar/),
    so search engines see two sites. An old #ar / #en link, then the visitor's last choice, then an Arabic
@@ -82,7 +83,7 @@
     <p class="crumb"><a href="index.html"><span class="en">Home</span><span class="ar">الرئيسية</span></a><span aria-hidden="true">/</span><span class="en">Side projects</span><span class="ar">المشاريع الجانبية</span></p>
     <p class="eyebrow"><span class="en">Alongside engineering</span><span class="ar">إلى جانب الهندسة</span></p>
     <h1 class="page-title"><span class="en">Side projects</span><span class="ar">المشاريع الجانبية</span></h1>
-    <p class="page-lead"><span class="en">Software I build next to my engineering work. The main one is ROZE, an accounting app that shop owners use every day.</span><span class="ar">برمجيات أبنيها إلى جانب عملي الهندسي، وأهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم.</span></p>
+    <p class="page-lead"><span class="en">Software and robots I build next to my engineering work. The main one is ROZE, an accounting app that shop owners use every day. The newest is a <a href="#hexapod">six-legged robot</a>, still on screen.</span><span class="ar">برمجيات وروبوتات أبنيها إلى جانب عملي الهندسي. أهمها ROZE، برنامج محاسبة يستخدمه أصحاب المحلات كل يوم، وأحدثها <a href="#hexapod">روبوت بست أرجل</a> ما زال على الشاشة.</span></p>
   </div>
 </div>
 <section id="rose">
@@ -190,6 +191,52 @@
       <span class="label"><span class="en">Built with</span><span class="ar">بُني باستخدام</span></span>
       <div class="chips"><span>TypeScript</span><span>React Native</span><span>Expo Router</span><span>SQLite</span><span>Zustand</span><span>Electron</span></div>
     </div>
+  </div>
+</section>
+<hr class="sheet-rule">
+
+<section id="hexapod" class="linen">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label"><span class="en">Hexapod · design and simulation, not built yet</span><span class="ar">روبوت سداسي الأرجل · تصميم ومحاكاة، لم يُبنَ بعد</span></p>
+      <h2><span class="en">Six legs, <em>walking</em> on screen</span><span class="ar">ست أرجل <em>تمشي</em> على الشاشة</span></h2>
+      <p class="sec-intro"><span class="en">It started with one leg with three degrees of freedom. The question was where such a leg could be used, and the answer was six of them. With some help from AI I imagined how the full robot could look, then drew it in SolidWorks.</span><span class="ar">بدأ برجل واحدة بثلاث درجات حرية. كان السؤال أين يمكن أن تُستخدم، فكان الجواب ستّ أرجل. وبمساعدة الذكاء الاصطناعي تخيّلتُ شكل الروبوت كاملاً، ثم رسمته على SolidWorks.</span></p>
+    </div>
+    <figure class="vid">
+      <video controls muted loop playsinline preload="none" width="1280" height="720" poster="../video/hexapod-walk.jpg" src="../video/hexapod-walk.mp4" aria-label="حركة على SolidWorks: الروبوت ينهض ويمشي دورتين بمشية ثلاثية ثم يجلس" data-ar-label="حركة على SolidWorks: الروبوت ينهض ويمشي دورتين بمشية ثلاثية ثم يجلس"></video>
+      <figcaption><span><span class="en">The SolidWorks model stands up, walks two tripod gait cycles and sits down</span><span class="ar">نموذج SolidWorks ينهض، ويمشي دورتين بثلاث أرجل بالتناوب، ثم يجلس</span></span><span class="tag"><span class="en">Simulation</span><span class="ar">محاكاة</span></span></figcaption>
+    </figure>
+    <div class="specs">
+      <div><b class="ltr">18</b><span><span class="en">Degrees of freedom, three in each leg</span><span class="ar">درجة حرية، ثلاث في كل رجل</span></span></div>
+      <div><b class="ltr">124</b><span><span class="en">Components in the full assembly</span><span class="ar">مكوّناً في التجميع الكامل</span></span></div>
+      <div><b class="ltr">~2.7 kg</b><span><span class="en">Estimated mass, from the volumes in the model</span><span class="ar">الكتلة المقدّرة من أحجام القطع في النموذج</span></span></div>
+      <div><b class="ltr">40 mm/s</b><span><span class="en">Walking speed in the simulation</span><span class="ar">سرعة المشي في المحاكاة</span></span></div>
+    </div>
+    <h3 class="sub-h"><span class="en">Checked <em>before</em> printing</span><span class="ar">فُحص <em>قبل</em> الطباعة</span></h3>
+    <p class="sub-intro"><span class="en">Highest load on each servo during the simulated walk, as a share of its stall torque. The loads come from the mass and centre of gravity of every part in the model.</span><span class="ar">أعلى حمل على كل سيرفو خلال المشي في المحاكاة، كنسبة من عزم توقّفه. حُسبت الأحمال من كتلة كل قطعة ومركز ثقلها في النموذج.</span></p>
+    <div class="results three">
+      <div class="kpi">
+        <span class="k-label"><span class="en">Hip servo · MG996R</span><span class="ar">سيرفو الورك · MG996R</span></span>
+        <b class="k-value ltr">2%</b>
+        <div class="meter" role="img" aria-label="2%"><i style="--v:2%"></i></div>
+      </div>
+      <div class="kpi">
+        <span class="k-label"><span class="en">Femur servo · DS3218</span><span class="ar">سيرفو الفخذ · DS3218</span></span>
+        <b class="k-value ltr">25%</b>
+        <div class="meter" role="img" aria-label="25%"><i style="--v:25%"></i></div>
+      </div>
+      <div class="kpi">
+        <span class="k-label"><span class="en">Knee servo · MG996R</span><span class="ar">سيرفو الركبة · MG996R</span></span>
+        <b class="k-value ltr">39%</b>
+        <div class="meter" role="img" aria-label="39%"><i style="--v:39%"></i></div>
+      </div>
+    </div>
+    <ul class="bullets">
+      <li><span class="en">No interference between parts in nine poses, from sitting to a fully folded leg.</span><span class="ar">لا تداخل بين القطع في تسع وضعيات، من الجلوس حتى طيّ الرجل بالكامل.</span></li>
+      <li><span class="en">The centre of gravity stays at least 75 mm inside the support area while walking.</span><span class="ar">يبقى مركز الثقل داخل مثلث الارتكاز بهامش لا يقل عن 75 مم أثناء المشي.</span></li>
+      <li><span class="en">Next step: print one leg and see whether it holds up in real life.</span><span class="ar">الخطوة التالية: طباعة رجل واحدة واختبارها في الواقع.</span></li>
+    </ul>
+    <div class="chips" style="margin-top:22px"><span>SolidWorks</span><span>Inverse kinematics</span><span>Tripod gait</span><span>MG996R</span><span>DS3218</span></div>
   </div>
 </section>
 <nav class="pager wrap" aria-label="More pages">
